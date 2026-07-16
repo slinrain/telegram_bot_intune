@@ -29,8 +29,8 @@ jobs:
           
           MIN_VERSION_BROKER_22 = "3.0.2-jammy"
           MIN_VERSION_BROKER_24 = "3.0.2-noble"
-          MIN_VERSION_INTUNE_22 = "1.2603.31-jammy"
-          MIN_VERSION_INTUNE_24 = "1.2603.31-noble"
+          MIN_VERSION_INTUNE_22 = "1.2605.16-jammy"
+          MIN_VERSION_INTUNE_24 = "1.2605.16-noble"
           
           BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
           CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
